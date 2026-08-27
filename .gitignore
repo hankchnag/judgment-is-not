@@ -1,0 +1,10 @@
+# Course materials — never publish per AGENTS.md hard constraint
+reference/
+
+# Local tooling, not part of the deliverable
+.agents/
+skills-lock.json
+
+# OS cruft
+Thumbs.db
+.DS_Store

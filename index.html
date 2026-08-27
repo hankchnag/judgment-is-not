@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Articulation Became Free. Judgment Did Not. — 表述變免費了，判斷沒有</title>
+  <meta name="description" content="An interactive, bilingual science-communication piece on what changes when AI enters innovation work — and what does not." />
+  <meta name="theme-color" content="#0A0E14" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <!-- Fixed Top Header -->
+  <header class="top-header-bar">
+    <div class="brand-label">
+      <span class="en">Research Memo · IMD MBA Elective</span>
+      <span class="zh">研究備忘錄 · IMD MBA 選修課程</span>
+    </div>
+    <button id="langToggleBtn" class="lang-toggle-btn" onclick="AppNav.toggleLanguage()" aria-label="Toggle language">
+      <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <span class="en"><b>EN</b> / 繁中</span>
+      <span class="zh"><b>繁中</b> / EN</span>
+    </button>
+  </header>
+
+  <!-- Floating Side Navigation Dots -->
+  <nav id="sideNavDots" class="side-nav-dots" aria-label="Slide Navigation"></nav>
+
+  <!-- Main Slides Wrapper (1 Topic Per Screen, Spacious & High Legibility) -->
+  <div class="slides-wrapper" id="slidesWrapper">
+
+    <!-- ====================================================================
+         SLIDE 0: HERO (TITLE & STANDFIRST)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-0">
+      <div class="slide-content" style="text-align:center; max-width:820px;">
+        <div class="chapter-badge" style="justify-content:center;">
+          <span class="en">00 · Introduction</span>
+          <span class="zh">00 · 引言</span>
+        </div>
+        <h1 style="margin:12px 0;">
+          <span class="en">Articulation became <span class="hl">free</span>.<br>Judgment did not.</span>
+          <span class="zh">表述變免費了，<span class="hl">判斷</span>沒有。</span>
+        </h1>
+        <p class="lead-text" style="margin:14px auto; max-width:760px;">
+          <span class="en">AI made writing a convincing proposal nearly free. It did not make deciding where to look, or standing behind a conclusion, any cheaper. Innovation still requires three distinct choices: <b>Direction</b>, <b>Distinctiveness</b>, and <b>Commitment</b>.</span>
+          <span class="zh">AI 讓「寫出一份聽起來很像樣的提案」幾乎不用成本。但它沒有讓「決定要往哪個方向找」和「敢不敢為結論負責」變便宜。創新依然取決於三個根本抉擇：<b>方向（Direction）</b>、<b>差異度（Distinctiveness）</b>與<b>承諾（Commitment）</b>。</span>
+        </p>
+        <div style="display:flex; justify-content:center; margin-top:12px;">
+          <button type="button" class="btn-primary" onclick="AppNav.goToNext()" style=" padding:8px 24px;">
+            <span class="en">Begin Interactive Experience</span>
+            <span class="zh">進入互動體驗</span>
+            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 1: FIGURE 1 (INTERACTIVE COST MATRIX)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-1">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">Core Framework · Cost Matrix</span>
+          <span class="zh">核心框架 · 成本矩陣</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">What got cheap vs what did not</span>
+          <span class="zh">什麼變免費了？什麼完全沒有變？</span>
+        </div>
+        <p class="body-text">
+          <span class="en">Compare the collapse of articulation cost against the persistent cost of human judgment across the 3 innovation phases:</span>
+          <span class="zh">比對 AI 在創新三個階段帶來的表述降本，以及人類判斷不可替代的責任成本：</span>
+        </p>
+
+        <div style="display:flex; gap:8px; margin:8px 0;">
+          <button type="button" class="chip-btn active" id="btnMatrixAll" onclick="MatrixEngine.showMode('all')">
+            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            <span class="en">View Complete Matrix</span><span class="zh">檢視完整矩陣</span>
+          </button>
+          <button type="button" class="chip-btn" id="btnMatrixFree" onclick="MatrixEngine.showMode('free')">
+            <span class="en">Articulation (~0 Cost)</span><span class="zh">高亮：表述成本歸零</span>
+          </button>
+          <button type="button" class="chip-btn" id="btnMatrixUnchanged" onclick="MatrixEngine.showMode('unchanged')">
+            <span class="en">Judgment (Unchanged)</span><span class="zh">高亮：判斷成本不變</span>
+          </button>
+        </div>
+
+        <div class="fig-container">
+          <svg viewBox="0 0 680 230" preserveAspectRatio="xMidYMid meet" role="img" id="fig1Svg">
+            <text x="118" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#081F5C">
+              <tspan class="en">1 · DIRECTION (Generation)</tspan><tspan class="zh">1 · 方向（發想階段）</tspan>
+            </text>
+            <text x="340" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#081F5C">
+              <tspan class="en">2 · DISTINCTIVENESS (Development)</tspan><tspan class="zh">2 · 差異度（發展階段）</tspan>
+            </text>
+            <text x="562" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#081F5C">
+              <tspan class="en">3 · COMMITMENT (Evaluation)</tspan><tspan class="zh">3 · 承諾（評估階段）</tspan>
+            </text>
+
+            <!-- Top Row: Articulation -->
+            <g class="matrix-box top-box" id="mTop1">
+              <rect x="20" y="32" width="196" height="58" rx="8" fill="#D0E3FF" stroke="#7096D1" stroke-width="1.5"/>
+              <text x="118" y="55" text-anchor="middle" font-size="11.5" fill="rgba(8,31,92,.82)"><tspan class="en">producing a concept</tspan><tspan class="zh">寫出像樣概念</tspan></text>
+              <text x="118" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#334EAC"><tspan class="en">Cost fell to ~0</tspan><tspan class="zh">成本趨近於零</tspan></text>
+            </g>
+
+            <g class="matrix-box top-box" id="mTop2">
+              <rect x="242" y="32" width="196" height="58" rx="8" fill="#D0E3FF" stroke="#7096D1" stroke-width="1.5"/>
+              <text x="340" y="55" text-anchor="middle" font-size="11.5" fill="rgba(8,31,92,.82)"><tspan class="en">turning into a proposal</tspan><tspan class="zh">修飾成精美提案</tspan></text>
+              <text x="340" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#334EAC"><tspan class="en">Cost fell to ~0</tspan><tspan class="zh">成本趨近於零</tspan></text>
+            </g>
+
+            <g class="matrix-box top-box" id="mTop3">
+              <rect x="464" y="32" width="196" height="58" rx="8" fill="#D0E3FF" stroke="#7096D1" stroke-width="1.5"/>
+              <text x="562" y="55" text-anchor="middle" font-size="11.5" fill="rgba(8,31,92,.82)"><tspan class="en">producing a verdict</tspan><tspan class="zh">產出合理評判</tspan></text>
+              <text x="562" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#334EAC"><tspan class="en">Cost fell to ~0</tspan><tspan class="zh">成本趨近於零</tspan></text>
+            </g>
+
+            <!-- Bottom Row: Judgment -->
+            <g class="matrix-box bot-box" id="mBot1">
+              <rect x="20" y="100" width="196" height="58" rx="8" fill="#081F5C"/>
+              <text x="118" y="123" text-anchor="middle" font-size="11.5" font-weight="600" fill="#F7F2EB"><tspan class="en">deciding where to search</tspan><tspan class="zh">決定往哪裡找</tspan></text>
+              <text x="118" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#BAD6EB"><tspan class="en">Cost Unchanged</tspan><tspan class="zh">成本完全沒降</tspan></text>
+            </g>
+
+            <g class="matrix-box bot-box" id="mBot2">
+              <rect x="242" y="100" width="196" height="58" rx="8" fill="#081F5C"/>
+              <text x="340" y="123" text-anchor="middle" font-size="11.5" font-weight="600" fill="#F7F2EB"><tspan class="en">actually moving the search</tspan><tspan class="zh">真的換地方找</tspan></text>
+              <text x="340" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#BAD6EB"><tspan class="en">Cost Unchanged</tspan><tspan class="zh">成本完全沒降</tspan></text>
+            </g>
+
+            <g class="matrix-box bot-box" id="mBot3">
+              <rect x="464" y="100" width="196" height="58" rx="8" fill="#081F5C"/>
+              <text x="562" y="123" text-anchor="middle" font-size="11.5" font-weight="600" fill="#F7F2EB"><tspan class="en">standing behind the call</tspan><tspan class="zh">為這個判斷負責</tspan></text>
+              <text x="562" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#BAD6EB"><tspan class="en">Cost Unchanged</tspan><tspan class="zh">成本完全沒降</tspan></text>
+            </g>
+
+            <text x="340" y="196" text-anchor="middle" font-size="12.5" font-weight="700" fill="#081F5C">
+              <tspan class="en">Top row: Articulation (Free). Bottom row: Judgment (Unchanged).</tspan>
+              <tspan class="zh">上排是「把話說好」（免費），下排是「做出判斷」（完全沒降）</tspan>
+            </text>
+          </svg>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: Pick an Industry</span><span class="zh">下一步：選擇產業</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 2: STEP 1 (INDUSTRY SELECTOR)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-2">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">Step 1 · Pick Industry</span>
+          <span class="zh">步驟一 · 選擇產業</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Start with an industry you know well</span>
+          <span class="zh">從一個你熟悉的產業開始</span>
+        </div>
+        <p class="body-text">
+          <span class="en">Select any MBA benchmark opportunity space below to generate 3 independent venture concepts:</span>
+          <span class="zh">點選下方任一商學院基準產業空間，生成 3 個獨立商業概念：</span>
+        </p>
+
+        <div class="interactive-box">
+          <div class="input-row">
+            <input type="text" id="industryInput" class="text-input" placeholder="例如：半導體供應鏈 / semiconductor supply chain" value="半導體供應鏈" />
+            <button type="button" id="generateBtn" class="btn-primary" onclick="AppNav.handleGenerate()">
+              <span class="en">Generate 3 Concepts</span>
+              <span class="zh">生成 3 個商業概念</span>
+              <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+          <div id="industryChips" class="industry-chips"></div>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: Make your intuitive choice</span>
+          <span class="zh">下一步：做出你的直覺抉擇</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 3: 01 BEAT 1 (THREE CONCEPT CARDS)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-3">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">01 · Convergence · Beat 1</span>
+          <span class="zh">01 · 收斂陷阱 · 第一拍</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Which one is <span class="hl">least</span> like an AI idea?</span>
+          <span class="zh">哪一個<span class="hl">最不像</span> AI 會想出來的？</span>
+        </div>
+        <p class="body-text">
+          <span class="en">Here are three ventures generated independently. Pick the one you believe is most distinct:</span>
+          <span class="zh">這是三個獨立生成的事業概念。選出你認為最獨特、最不像機器產出的一個：</span>
+        </p>
+
+        <div id="c2CardsContainer" style="margin:8px 0;"></div>
+
+        <div id="c2CardChosenStat" style="display:none; text-align:center; margin-top:6px;">
+          <div class="stat-pill">
+            <span id="c2AgreeStat">52</span>%
+            <span class="en">of readers made the exact same choice as you</span>
+            <span class="zh">的讀者跟你做出相同選擇</span>
+          </div>
+        </div>
+
+        <button type="button" class="next-slide-prompt" id="btnToScatterSlide" onclick="AppNav.goToNext()" style="display:none; margin-top:8px;">
+          <span class="en">Next: Watch what happens if we ask 10 more times</span>
+          <span class="zh">下一步：看看再問十次會發生什麼</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 4: 01 BEAT 2 (2D SCATTER CONVERGENCE)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-4">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">01 · Convergence · Beat 2</span>
+          <span class="zh">01 · 收斂陷阱 · 第二拍</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Now watch what happens when we ask ten more times</span>
+          <span class="zh">現在看看再問十次會發生什麼</span>
+        </div>
+
+        <div class="interactive-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <p class="body-text" style="font-weight:700; margin:0;">
+              <span class="en">Run 10 independent model simulations:</span>
+              <span class="zh">執行 10 次獨立模型生成模擬：</span>
+            </p>
+            <button type="button" id="c2MoreBtn" class="btn-primary" onclick="AppNav.handleC2More()" style="min-height:30px; padding:4px 12px; ">
+              <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="en">Run Simulation</span>
+              <span class="zh">執行生成</span>
+            </button>
+          </div>
+
+          <div id="c2ClusterDisplay" class="cluster-container"></div>
+
+          <div id="c2AfterMoreReveal" style="display:none; margin-top:6px;">
+            <div class="pull-quote">
+              <span class="en">They land in the same place. Yours did too.</span>
+              <span class="zh">它們全部落在同一塊。你選的那個也在裡面。</span>
+            </div>
+            <p class="body-text">
+              <span class="en"><b>Haefner et al. (2021):</b> AI resolves the <b>information-processing constraint</b>, but cannot escape the <b>local-search constraint</b>. As shown in Lecture 2: 3 models from 3 separate tech giants (GPT, Claude, Gemini) converge on the exact same gig-worker concept. Technical independence is not independent search!</span>
+              <span class="zh"><b>Haefner 等人（2021）：</b>AI 解決了<b>資訊處理限制</b>，但解不了<b>局部搜尋限制</b>。課堂實測證實：三家不同公司的頂級模型（GPT、Claude、Gemini），各自獨立生成卻全部收斂到同一個零工信貸機制——技術上的獨立，不等於搜尋方向的獨立！</span>
+            </p>
+          </div>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: Why Sequence Matters (Search Budget)</span>
+          <span class="zh">下一步：探索順序至關重要</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 5: 01 SEQUENCE MATTERS (AI-FIRST VS HUMAN-FIRST)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-5">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">01 · Sequence Matters · Search Budget</span>
+          <span class="zh">01 · 順序至關重要 · 探索預算</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Exploration is a one-shot budget</span>
+          <span class="zh">探索只有一次預算，花在第一手</span>
+        </div>
+        <p class="body-text">
+          <span class="en">In both workflows, the second step is local refinement. What differs is only where you begin:</span>
+          <span class="zh">在兩種流程中，第二步都只是就近微調。差別只在於你的起點在哪裡：</span>
+        </p>
+
+        <div style="display:flex; gap:8px; margin:6px 0;">
+          <button type="button" class="chip-btn active" id="btnSeqAiFirst" onclick="SeqEngine.showMode('ai-first')">
+            <span class="en">1 · AI-First Workflow</span><span class="zh">1 · AI-First 流程</span>
+          </button>
+          <button type="button" class="chip-btn" id="btnSeqHumanFirst" onclick="SeqEngine.showMode('human-first')">
+            <span class="en">2 · Human-First Workflow</span><span class="zh">2 · Human-First 流程</span>
+          </button>
+        </div>
+
+        <div class="fig-container">
+          <svg viewBox="0 0 680 220" preserveAspectRatio="xMidYMid meet" role="img" id="fig4Svg">
+            <rect x="20" y="20" width="640" height="150" rx="12" fill="none" stroke="rgba(8,31,92,.30)" stroke-width="1.8" stroke-dasharray="7 6"/>
+            
+            <!-- AI First Box -->
+            <g id="seqAiGroup">
+              <ellipse cx="200" cy="95" rx="90" ry="42" fill="#D0E3FF"/>
+              <text x="200" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="rgba(8,31,92,.72)">
+                <tspan class="en">AI default convergence zone</tspan><tspan class="zh">AI 的預設收斂區域</tspan>
+              </text>
+              <circle cx="200" cy="95" r="6" fill="#081F5C"/>
+              <circle cx="228" cy="85" r="3.5" fill="#334EAC"/><circle cx="175" cy="84" r="3.5" fill="#334EAC"/><circle cx="223" cy="112" r="3.5" fill="#334EAC"/>
+              <line x1="200" y1="95" x2="223" y2="87" stroke="#334EAC" stroke-width="1.5"/>
+              <text x="200" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#081F5C">
+                <tspan class="en">AI-first: Start at the centre</tspan><tspan class="zh">AI-first：起點在預設正中央</tspan>
+              </text>
+            </g>
+
+            <!-- Human First Box -->
+            <g id="seqHumanGroup">
+              <circle cx="508" cy="88" r="6.5" fill="#081F5C"/>
+              <circle cx="536" cy="76" r="3.5" fill="#334EAC"/><circle cx="482" cy="75" r="3.5" fill="#334EAC"/><circle cx="532" cy="106" r="3.5" fill="#334EAC"/>
+              <line x1="508" y1="88" x2="531" y2="78" stroke="#334EAC" stroke-width="1.5"/>
+              <text x="508" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#081F5C">
+                <tspan class="en">Human-first: Start outside in unexplored space</tspan><tspan class="zh">Human-first：起點在未探索的外圍</tspan>
+              </text>
+            </g>
+
+            <text x="340" y="196" text-anchor="middle" font-size="12.5" font-weight="700" fill="#081F5C">
+              <tspan class="en">Choose the sequence — not just the tool.</tspan>
+              <tspan class="zh">選順序，不只是選工具。</tspan>
+            </text>
+          </svg>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: The Collective Cost (5 Business Units)</span>
+          <span class="zh">下一步：集體代價（五個事業部實驗）</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 6: 02 COLLECTIVE COST (5 UNITS SLIDER & BCG STUDY)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-6">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">02 · The Collective Cost (Session 2)</span>
+          <span class="zh">02 · 集體代價（第二堂課核心）</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">More output is <span class="hl">not</span> broader search</span>
+          <span class="zh">產量變多 <span class="hl">≠</span> 探索範圍變大</span>
+        </div>
+
+        <!-- C3 Interactive Slider Box -->
+        <div class="interactive-box">
+          <div style="font-weight:700; color:var(--ink); margin-bottom:6px;">
+            <span class="en">5 Business Units, each generating 3 ideas (15 total). Drag AI adoption:</span>
+            <span class="zh">5 個事業部各自提出 3 個點子（共 15 個）。拉動滑桿調整導入 AI 的團隊數：</span>
+          </div>
+
+          <div class="c3-slider-row">
+            <span style="font-weight:800;">0/5 AI</span>
+            <input type="range" min="0" max="5" value="0" id="c3AiSlider" class="c3-slider" />
+            <span style="font-weight:800;">5/5 AI</span>
+          </div>
+
+          <div class="c3-stats-bar">
+            <div class="c3-stat-card">
+              <div class="c3-stat-val" id="c3IdeasCounter">15</div>
+              <div class="c3-stat-lbl"><span class="en">Total Ideas (Constant)</span><span class="zh">總點子數（完全不變）</span></div>
+            </div>
+            <div class="c3-stat-card">
+              <div class="c3-stat-val" id="c3DirectionsCounter" style="color:var(--data-2);">12</div>
+              <div class="c3-stat-lbl"><span class="en">Distinct Directions</span><span class="zh">有效探索方向數</span></div>
+            </div>
+          </div>
+
+          <!-- 15 Dots Dynamic Visualization -->
+          <svg viewBox="0 0 680 130" id="c3DotsCanvas" style="width:100%; height:auto; background:var(--paper); border:1px solid var(--rule); border-radius:6px;">
+            <g id="c3DotsGroup"></g>
+          </svg>
+        </div>
+
+        <div class="pull-quote" style="margin:6px 0;  line-height:1.55;">
+          <span class="en"><b>BCG Field Experiment (750+ consultants):</b> Individual performance improved <b>+40%</b>, while collective idea diversity collapsed by <b>−41%</b>. Senior management sees tripled output and celebrates a productivity success, completely missing the dangerous portfolio homogenization!</span>
+          <span class="zh"><b>BCG 實地研究（750+ 顧問）：</b>個人表現提升 <b>+40%</b>，但團隊間的點子差異度暴跌 <b>−41%</b>。高階主管看見產量暴增三倍誤以為大獲成功，完全沒察覺整個公司的創新組合已經同質化塌陷！</span>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: Iteration Drift (Improve with AI)</span>
+          <span class="zh">下一步：迭代漂移（用 AI 改進）</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 7: 03 ITERATION DRIFT (C4 INTERACTION & 3 FILTERS)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-7">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">03 · Iteration Drift (Session 3)</span>
+          <span class="zh">03 · 迭代漂移（第三堂課核心）</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Every round pulls you toward the <span class="hl">average</span></span>
+          <span class="zh">每改一輪，你就更靠近<span class="hl">平均值</span>一點</span>
+        </div>
+
+        <!-- C4 Interactive Box -->
+        <div class="interactive-box">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div style=" font-weight:800; color:var(--data-2);">
+              <span class="en">Round <span id="c4RoundNum">0</span> of 4</span>
+              <span class="zh">第 <span id="c4RoundNum">0</span> 次修改（共 4 輪）</span>
+            </div>
+            <button type="button" id="c4ImproveBtn" class="btn-primary" style="min-height:30px; padding:4px 12px; ">
+              <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="en">Improve with AI</span>
+              <span class="zh">用 AI 改進</span>
+            </button>
+          </div>
+
+          <div class="similarity-meter-container">
+            <div style="display:flex; justify-content:space-between;  font-weight:700;">
+              <span><span class="en">Similarity to standard corporate baseline</span><span class="zh">與標準商業基準之相似度</span></span>
+              <span id="c4SimScore" style="color:var(--ink); ">38%</span>
+            </div>
+            <div class="similarity-bar-track">
+              <div class="similarity-bar-fill" id="c4SimFill" style="width:38%;"></div>
+            </div>
+          </div>
+
+          <div id="c4TextDisplay" class="pitch-card" style="margin:6px 0;  line-height:1.55;">
+            <span class="en">“B2B on-demand fabric sampling for local fashion designers. Rapid prototyping with regional mills.”</span>
+            <span class="zh">「為在地獨立服裝設計師提供 B2B 隨選布料打樣平台，與區域織布廠即時連線。」</span>
+          </div>
+        </div>
+
+        <p class="body-text" >
+          <span class="en"><b>The Three Independent Filters:</b> Ideas converge not only because of AI (which prefers the most popular tokens), but because group discussions filter for what is easiest to defend, and corporate submission templates filter for what is already fully formed (Figure 7).</span>
+          <span class="zh"><b>三道獨立收斂濾網：</b>點子會迅速收斂，不只因為 AI（偏好最常見字詞），還因為小組共識偏好「最好辯護的」，以及企業審查表單偏好「已經說得清楚的」。真正前瞻的賭注往往在第一道濾網就被篩除！</span>
+        </p>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: 5 Places to Intervene in Search</span>
+          <span class="zh">下一步：介入搜尋系統的 5 個支點</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 8: 03 FIVE SEARCH INTERVENTIONS (FIGURE 8 & INTERACTIVE LENSES)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-8">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">Search Design · Session 3 Mechanism</span>
+          <span class="zh">搜尋設計 · 第三堂課核心機制</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Diversity comes from <span class="hl">structure</span>, not volume</span>
+          <span class="zh">多樣性來自<span class="hl">結構</span>，不是產量</span>
+        </div>
+        <p class="body-text">
+          <span class="en">Click on the 5 search intervention lenses below to see how structured exploration breaks the default:</span>
+          <span class="zh">點擊下方 5 個搜尋介入支點，檢視如何透過結構化設計打破預設收斂：</span>
+        </p>
+
+        <!-- 5 Interactive Lens Cards -->
+        <div class="lenses-5-grid">
+          <div class="lens-card active" onclick="LensesEngine.selectLens(1)">
+            <div class="lens-num">01</div>
+            <div class="lens-title"><span class="en">Framing</span><span class="zh">題目框架</span></div>
+          </div>
+          <div class="lens-card" onclick="LensesEngine.selectLens(2)">
+            <div class="lens-num">02</div>
+            <div class="lens-title"><span class="en">Knowledge</span><span class="zh">輸入知識</span></div>
+          </div>
+          <div class="lens-card" onclick="LensesEngine.selectLens(3)">
+            <div class="lens-num">03</div>
+            <div class="lens-title"><span class="en">Alternatives</span><span class="zh">替代產出</span></div>
+          </div>
+          <div class="lens-card" onclick="LensesEngine.selectLens(4)">
+            <div class="lens-num">04</div>
+            <div class="lens-title"><span class="en">Redirection</span><span class="zh">反饋轉向</span></div>
+          </div>
+          <div class="lens-card" onclick="LensesEngine.selectLens(5)">
+            <div class="lens-num">05</div>
+            <div class="lens-title"><span class="en">Organisation</span><span class="zh">組織架構</span></div>
+          </div>
+        </div>
+
+        <div id="lensDetailBox" class="interactive-box" style="padding:10px 14px;">
+          <div class="interactive-box-title" id="lensDetailTitle">
+            <span class="en">01 · Problem Framing</span>
+            <span class="zh">01 · 題目框架 (Problem Framing)</span>
+          </div>
+          <p class="body-text" id="lensDetailDesc" style="margin:0; ">
+            <span class="en">Change how the innovation problem or opportunity space is defined. Don’t ask “how to optimize existing operations with AI”; define unmet edge-case scenarios instead.</span>
+            <span class="zh">改變創新問題或機會空間的表述方式。不要問「如何用 AI 優化既有業務」，而是定義未被滿足的邊緣場景。</span>
+          </p>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: The Zano Drone Case (2 Decisions)</span>
+          <span class="zh">下一步：Zano 無人機募資案例</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 9: 04 ZANO CASE (DYNAMIC DECISION BRANCHES)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-9">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">04 · The Verdict — Zano (Session 4)</span>
+          <span class="zh">04 · 判決 — Zano 案例（第四堂課）</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Twelve thousand people said <span class="hl">yes</span>.</span>
+          <span class="zh">一萬二千個人說了<span class="hl">好</span>。</span>
+        </div>
+
+        <div class="pitch-card">
+          <span class="en">“A hardware startup develops a small €200 consumer drone controlled by smartphone with follow-me and obstacle avoidance. Delivery in 6–8 months with working prototypes and suppliers.”</span>
+          <span class="zh">「一家硬體新創正在開發一款 €200 小型手機控制無人機，具備跟隨與避障功能。預計 6-8 個月出貨，宣稱已有運作原型與供應商。」</span>
+        </div>
+
+        <!-- Question 1 -->
+        <p class="body-text" style="font-weight:700; margin:4px 0;">
+          <span class="en">Question 1: Advance to diligence, or pass?</span>
+          <span class="zh">問題一：進入盡職調查，還是放棄？</span>
+        </p>
+        <div id="zanoQ1Actions" class="decision-actions">
+          <button type="button" id="btnZanoAdvance" class="btn-decision btn-advance"><span class="en">Advance to diligence</span><span class="zh">進入盡職調查</span></button>
+          <button type="button" id="btnZanoPass" class="btn-decision btn-pass"><span class="en">Pass</span><span class="zh">放棄</span></button>
+        </div>
+        <div id="zanoQ1Stat" class="stat-pill" style="display:none; margin:6px 0;">
+          <span id="zanoQ1Pct">78</span>% <span class="en">of readers chose advance</span><span class="zh">的讀者在第一問選擇進入盡調</span>
+        </div>
+
+        <!-- Question 2 (Triggered only on Advance) -->
+        <div id="btnToZanoQ2Slide" style="display:none; margin-top:8px;">
+          <p class="body-text" style="font-weight:700; margin:4px 0;">
+            <span class="en">Question 2: Would you release production capital?</span>
+            <span class="zh">問題二：那麼，你要放量產的錢嗎？</span>
+          </p>
+          <div id="zanoQ2Actions" class="decision-actions">
+            <button type="button" id="btnZanoCapYes" class="btn-decision btn-advance"><span class="en">Release Capital</span><span class="zh">放錢量產</span></button>
+            <button type="button" id="btnZanoCapNo" class="btn-decision btn-pass"><span class="en">Withhold / Not yet</span><span class="zh">還不行 / 暫扣</span></button>
+          </div>
+        </div>
+
+        <!-- Dynamic Branch Analysis Box -->
+        <div id="zanoDynamicBranchBox" style="display:none; margin-top:8px;">
+          <div class="branch-analysis-box" id="branchCard">
+            <div class="branch-tag" id="branchTag"><span class="en">Decision Analysis</span><span class="zh">分析結果</span></div>
+            <div id="branchTitle" style=" font-weight:800; color:var(--ink); margin-bottom:3px;"></div>
+            <div id="branchBody" style=" line-height:1.55; color:var(--ink-80);"></div>
+          </div>
+
+          <!-- Historical Facts Summary -->
+          <div class="big-stat-grid">
+            <div class="big-stat-item">
+              <div class="big-stat-num" id="numBackers">12,000+</div>
+              <div class="big-stat-label"><span class="en">Backers</span><span class="zh">支持者</span></div>
+            </div>
+            <div class="big-stat-item">
+              <div class="big-stat-num" id="numPledged">≈£2.3m</div>
+              <div class="big-stat-label"><span class="en">Pledged</span><span class="zh">募得金額</span></div>
+            </div>
+            <div class="big-stat-item">
+              <div class="big-stat-num" id="numTarget">≈20×</div>
+              <div class="big-stat-label"><span class="en">Target</span><span class="zh">超標倍數</span></div>
+            </div>
+          </div>
+
+          <!-- Diligence Findings Accordion -->
+          <div class="diligence-findings-box">
+            <div style="font-weight:800; color:var(--ink); margin-bottom:3px;">
+              <span class="en">What Diligence Actually Found (Lecture 4 Slide 7):</span>
+              <span class="zh">盡職調查實際上查出了什麼？（第四堂課第 7 頁）：</span>
+            </div>
+            <ul>
+              <li><span class="en">Claimed obstacle avoidance was never continuously demonstrated outside.</span><span class="zh">宣稱的避障與跟隨功能，從未在公司外部連續展示成功過。</span></li>
+              <li><span class="en">Product readiness was substantially overstated in text.</span><span class="zh">文字提案上的「可運作原型」被嚴重過度誇大。</span></li>
+              <li><span class="en">A genuine factory pilot build was completely skipped.</span><span class="zh">為了趕出貨期程，團隊完全跳過了真實的工廠試產驗證。</span></li>
+              <li><span class="en">Critical hardware engineering and mass-production capabilities were missing.</span><span class="zh">團隊缺乏關鍵的硬體量產與供應鏈工程能力。</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: 4-Role Consensus Simulator</span>
+          <span class="zh">下一步：4 角色決策模擬實驗室</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 10: 04 FOUR ROLES CONSENSUS SIMULATOR (ROLE LAB)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-10">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">04 · False Consensus Lab · 4 Perspectives</span>
+          <span class="zh">04 · 虛假共識實驗室 · 4 種視角模擬</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Why a single “YES” hid four incompatible questions</span>
+          <span class="zh">為什麼一個「好」，掩蓋了 4 個互不相通的問題？</span>
+        </div>
+        <p class="body-text">
+          <span class="en">Click on each role below to simulate the exact question they answered and uncover the blind spot:</span>
+          <span class="zh">點選下方 4 個角色進行模擬，檢視他們各自回答了什麼問題，看清「致命虛假共識」的由來：</span>
+        </p>
+
+        <!-- 4 Role Selector Buttons with Minimal SVG Icons -->
+        <div class="role-tabs-grid">
+          <div class="role-tab-btn active" id="roleTab0" onclick="RoleSimEngine.selectRole(0)">
+            <div class="role-tab-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+            </div>
+            <div class="role-tab-name"><span class="en">1 · AI Model</span><span class="zh">1 · AI 模型</span></div>
+          </div>
+          <div class="role-tab-btn" id="roleTab1" onclick="RoleSimEngine.selectRole(1)">
+            <div class="role-tab-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="role-tab-name"><span class="en">2 · 12k Backers</span><span class="zh">2 · 12,000 支持者</span></div>
+          </div>
+          <div class="role-tab-btn" id="roleTab2" onclick="RoleSimEngine.selectRole(2)">
+            <div class="role-tab-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="role-tab-name"><span class="en">3 · Investors</span><span class="zh">3 · 投資人與經理</span></div>
+          </div>
+          <div class="role-tab-btn" id="roleTab3" onclick="RoleSimEngine.selectRole(3)">
+            <div class="role-tab-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="role-tab-name"><span class="en">4 · Governance</span><span class="zh">4 · 你（最終決策者）</span></div>
+          </div>
+        </div>
+
+        <!-- Dynamic Role Simulation Dialogue Box -->
+        <div class="role-sim-box" id="roleSimBox">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div class="interactive-box-title" id="roleSimTitle">
+              <span class="en">Role Simulation: 1 · AI Model (LLM Scorer)</span>
+              <span class="zh">角色模擬：1 · AI 模型 (LLM Scorer)</span>
+            </div>
+            <span class="role-sim-ans-badge" id="roleSimVerdict">
+              <span class="en">Verdict: YES (Plausible)</span>
+              <span class="zh">回答：好 (YES / 概念合理)</span>
+            </span>
+          </div>
+
+          <div style=" color:var(--ink-72); margin:3px 0;" id="roleSimContext">
+            <span class="en">Context: Scans the pitch text, evaluating semantic coherence, pitch completeness, and novelty.</span>
+            <span class="zh">情境：讀取提案文字，計算語意流暢度、格式完整性與概念新穎度。</span>
+          </div>
+
+          <div class="role-sim-q" id="roleSimQuestion">
+            <span class="en">“Simulated Question: Is this proposal structured convincingly, and does it represent a distinctive direction worth investigating?”</span>
+            <span class="zh">「模擬問題：這份提案結構是否完整？文字是否具說服力且值得進一步調查？」</span>
+          </div>
+
+          <div style=" line-height:1.55; color:var(--ink); margin-top:4px;" id="roleSimBlindspot">
+            <span class="en"><b>Fatal Blind Spot:</b> The model only evaluates text representation. It cannot physically verify whether obstacle-avoidance chips and factory tooling actually exist.</span>
+            <span class="zh"><b>致命盲點：</b>模型只看文本（表述），完全無法驗證硬體工廠與真實物理世界的避障可行性。</span>
+          </div>
+        </div>
+
+        <!-- Break Consensus Button & Breakdown Display -->
+        <div style="display:flex; justify-content:center; margin-top:6px;">
+          <button type="button" class="btn-primary" id="btnBreakConsensus" onclick="RoleSimEngine.toggleConsensusBreakdown()" style=" padding:4px 14px;">
+            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span class="en">Break the "YES" Consensus Illusion</span>
+            <span class="zh">點擊打破「好」的虛假共識</span>
+          </button>
+        </div>
+
+        <div class="consensus-breakdown-card" id="consensusBreakdownCard" style="display:none;">
+          <div style=" font-weight:800; color:#FF8A8A; margin-bottom:3px;">
+            <span class="en">The Consensus Paradox: Everyone meant something different!</span>
+            <span class="zh">虛假共識的本質：每個人口中的「好」，定義完全不同！</span>
+          </div>
+          <div style=" line-height:1.55; color:#FF8A8A;">
+            <div class="en">
+              <b>AI said “YES”</b> = Proposal text is fluent and complete (Low articulation cost)<br>
+              <b>Backers said “YES”</b> = Sleek promo video, I desire one (Consumer desire)<br>
+              <b>Investors said “YES”</b> = 20× overfunded on Kickstarter (Hype signal)<br>
+              <b>You ultimately said “YES”</b> = Assumed all previous parties had verified engineering feasibility!
+            </div>
+            <div class="zh">
+              <b>AI 說「好」</b> = 文字完整流暢（表述低成本）<br>
+              <b>支持者說「好」</b> = 宣傳影片很酷、我想買（購買慾望）<br>
+              <b>投資人說「好」</b> = 募資 20 倍超標、市場熱度高（熱度信號）<br>
+              <b>你最後說「好」</b> = 誤以為前面三者都已經嚴謹驗證過硬體可行性了！
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: Who Judges What? (Sorting Game)</span>
+          <span class="zh">下一步：誰來判斷什麼？（互動分類）</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 11: 05 WHO JUDGES WHAT (C6 INTERACTIVE SORTING GAME)
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-11">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">05 · Who Judges What</span>
+          <span class="zh">05 · 誰來判斷什麼</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">Divide by <span class="hl">evidence</span>, not task</span>
+          <span class="zh">照<span class="hl">證據需求</span>分工，不照任務類型</span>
+        </div>
+
+        <!-- C6 Interactive Sorting Box -->
+        <div class="interactive-box">
+          <div style="font-weight:700; color:var(--ink); margin-bottom:6px;">
+            <span class="en">Tap each judgment below to assign it to AI or Humans:</span>
+            <span class="zh">點擊下方判斷項目，分類至「交給 AI」或「留給人判斷」：</span>
+          </div>
+
+          <div class="c6-chips-container" id="c6ChipsContainer">
+            <button type="button" class="c6-chip" data-id="novelty" onclick="C6Engine.handleChipClick('novelty')">
+              <span class="en">1 · Is it new? (Novelty)</span><span class="zh">1 · 新不新？（新穎度）</span>
+            </button>
+            <button type="button" class="c6-chip" data-id="usefulness" onclick="C6Engine.handleChipClick('usefulness')">
+              <span class="en">2 · Is it useful? (Utility)</span><span class="zh">2 · 有沒有用？（實用性）</span>
+            </button>
+            <button type="button" class="c6-chip" data-id="business" onclick="C6Engine.handleChipClick('business')">
+              <span class="en">3 · Can it make money? (Viability)</span><span class="zh">3 · 賺不賺得到錢？（商業潛力）</span>
+            </button>
+            <button type="button" class="c6-chip" data-id="pursuit" onclick="C6Engine.handleChipClick('pursuit')">
+              <span class="en">4 · Spend a slot? (Pursuit)</span><span class="zh">4 · 要不要花名額？（策略抉擇）</span>
+            </button>
+          </div>
+
+          <div class="c6-bins-grid">
+            <div class="c6-bin ai-bin" id="c6AiBin">
+              <div class="c6-bin-title">
+                <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+                <span class="en">Give to AI</span><span class="zh">交給 AI</span>
+              </div>
+              <div id="c6AiList" style=" font-weight:700; color:var(--ink);"></div>
+            </div>
+            <div class="c6-bin" id="c6HumanBin">
+              <div class="c6-bin-title">
+                <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <span class="en">Keep for People</span><span class="zh">必須由人決策</span>
+              </div>
+              <div id="c6HumanList" style=" font-weight:700; color:var(--ink);"></div>
+            </div>
+          </div>
+
+          <div id="c6Feedback" style="display:none;  font-weight:700; color:var(--data-2); text-align:center; margin-top:6px;">
+            <span class="en">Only "Novelty" belongs to AI (largest reference comparison set). Usefulness needs real users, business needs market, pursuit needs opportunity cost! (Figure 12)</span>
+            <span class="zh">只有「新不新」該交給 AI（擁有現存最大比對庫）。有用需要真人，商業需要市場團隊，名額需要組織機會成本！（圖 12）</span>
+          </div>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()">
+          <span class="en">Next: What happened to me (Author's MBA Case)</span>
+          <span class="zh">下一步：作者第一手親身經歷</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 12: 06 AUTHOR REAL MBA EXPERIENCE & 4-SESSION ERROR MATRIX
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-12">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">06 · Author's MBA Case Study</span>
+          <span class="zh">06 · 作者第一手親身經歷</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">I quietly broke protocol: <span class="hl">I cannot stand behind a bet I didn't place.</span></span>
+          <span class="zh">第一天我偷偷不照規則做：<span class="hl">我沒辦法為一個不是我下的賭注負責。</span></span>
+        </div>
+
+        <!-- 3-Step Interactive Story Box -->
+        <div class="author-experience-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+            <div style=" font-weight:800; color:var(--data-2);">
+              <span class="en">Session 1 Trajectory: Two Real Moves</span>
+              <span class="zh">第一堂課實錄：兩次真正的移動</span>
+            </div>
+            <button type="button" class="chip-btn" onclick="triggerFig2Animation()" style="min-height:24px; padding:2px 8px; ">
+              <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="en">Replay Vector Leap</span><span class="zh">重播軌跡躍遷</span>
+            </button>
+          </div>
+
+          <!-- Compact 2-column diffs -->
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:6px;">
+            <div class="author-diff-preview">
+              <span class="en"><b style="color:#FF6B6B;">1 · AI Opening Concept (Discarded):</b> “B2B fabric sampling platform for mid-sized European fashion brands”</span>
+              <span class="zh"><b style="color:#FF6B6B;">1 · AI 起始概念（整份丟掉）：</b>「中型歐洲服裝品牌的 B2B 打樣平台」</span>
+            </div>
+            <div class="author-diff-preview">
+              <span class="en"><b style="color:#33D6A6;">2 · My Hand-Written Concept:</b> “Personal styling consultant & curated story commerce”</span>
+              <span class="zh"><b style="color:#33D6A6;">2 · 我換成的自己手寫概念：</b>「個人穿搭顧問與故事行銷選品服務」</span>
+            </div>
+          </div>
+
+          <!-- Animated Trajectory SVG (Compact 130px) -->
+          <svg viewBox="0 0 680 130" preserveAspectRatio="xMidYMid meet" role="img" id="fig2Svg" style="width:100%; height:auto; max-height:125px; margin:4px 0; background:var(--fig-bg); border:1px solid var(--fig-border); border-radius:8px;">
+            <ellipse cx="160" cy="58" rx="88" ry="34" fill="#D0E3FF" class="traj-ellipse"/>
+            <text x="160" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="rgba(8,31,92,.72)"><tspan class="en">AI Default Convergence</tspan><tspan class="zh">AI 預設收斂區</tspan></text>
+            
+            <circle cx="160" cy="58" r="5.5" fill="#081F5C" id="trajStep1Dot"/>
+            <text x="160" y="112" text-anchor="middle" font-size="10.5" fill="rgba(8,31,92,.82)"><tspan class="en">1 · AI Opening Concept</tspan><tspan class="zh">1 · AI 起始概念</tspan></text>
+
+            <line x1="174" y1="55" x2="442" y2="46" stroke="#081F5C" stroke-width="2.2" id="trajMainLine"/>
+            <path d="M436 40 L448 45 L436 51" fill="none" stroke="#081F5C" stroke-width="2.2" id="trajArrowHead"/>
+            
+            <text x="310" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#334EAC" id="trajLeapText">
+              <tspan class="en">2 · I replaced it wholesale (Vector Leap) →</tspan><tspan class="zh">2 · 我整個換掉（向量躍遷） →</tspan>
+            </text>
+            
+            <circle cx="456" cy="45" r="6.5" fill="#334EAC" stroke="#081F5C" stroke-width="1.8" id="trajStep2Dot"/>
+            
+            <g id="trajSatellites">
+              <circle cx="488" cy="65" r="3.5" fill="#7096D1"/>
+              <circle cx="434" cy="68" r="3.5" fill="#7096D1"/>
+              <circle cx="482" cy="28" r="3.5" fill="#7096D1"/>
+              <line x1="456" y1="45" x2="483" y2="62" stroke="#7096D1" stroke-width="1.5"/>
+              <line x1="456" y1="45" x2="440" y2="64" stroke="#7096D1" stroke-width="1.5"/>
+              <line x1="456" y1="45" x2="480" y2="31" stroke="#7096D1" stroke-width="1.5"/>
+            </g>
+            
+            <text x="466" y="98" text-anchor="middle" font-size="10.5" fill="rgba(8,31,92,.82)"><tspan class="en">3 · AI refines nearby</tspan><tspan class="zh">3 · AI 在附近微調</tspan></text>
+          </svg>
+
+          <!-- The Core Purpose & Revelation Quote -->
+          <div class="pull-quote" style="margin:4px 0; padding:6px 12px; font-size:14.5px; line-height:1.65;">
+            <span class="en"><b>The Revelation:</b> “AI polished every detail: customer became ‘25–35 female managers’, added ‘40% return rate’. The pitch looked 10× stronger, yet my confidence fell. <b>The direction is mine, but not a single piece of evidence is mine.</b> If someone asks ‘where did that 40% come from’, I cannot answer!”</span>
+            <span class="zh"><b>核心真相：</b>「AI 改掉了概念細節：客群縮成『25–35 歲主管女性』、補上『退貨率超 40%』。文字比我寫的強很多，我對它的信心反而更低。<b>方向是我的，證據一個都不是我的。</b>如果有人問我『那個 40% 哪來的』，我答不出來——而那些恰恰就是讓提案看起來有說服力的東西！」</span>
+          </div>
+        </div>
+
+        <!-- 4-Session Same Mistake Matrix -->
+        <div style=" font-weight:800; color:var(--ink); margin-top:4px;">
+          <span class="en">Four Sessions: The Same Mistake in Four Outfits (Click to toggle)</span>
+          <span class="zh">四堂課實戰回顧：同一個錯誤換了四套衣服（點擊切換檢視）</span>
+        </div>
+
+        <div class="sessions-matrix-grid">
+          <div class="session-matrix-card active" onclick="AuthorMatrixEngine.selectSession(1)">
+            <div class="session-badge">Session 1</div>
+            <div class="session-topic"><span class="en">Styling Consultant</span><span class="zh">穿搭顧問</span></div>
+            <div class="session-confusion"><span class="en">Smooth ≠ Sound</span><span class="zh">讀起來順 ≠ 站得住</span></div>
+          </div>
+          <div class="session-matrix-card" onclick="AuthorMatrixEngine.selectSession(2)">
+            <div class="session-badge">Session 2</div>
+            <div class="session-topic"><span class="en">Medical Knee Brace</span><span class="zh">智慧復健護膝</span></div>
+            <div class="session-confusion"><span class="en">Defensible ≠ Novel</span><span class="zh">最好辯護 ≠ 最不一樣</span></div>
+          </div>
+          <div class="session-matrix-card" onclick="AuthorMatrixEngine.selectSession(3)">
+            <div class="session-badge">Session 3</div>
+            <div class="session-topic"><span class="en">Cross-Industry Analogy</span><span class="zh">跨產業類比</span></div>
+            <div class="session-confusion"><span class="en">Rephrasing ≠ Re-betting</span><span class="zh">換講法 ≠ 換賭注</span></div>
+          </div>
+          <div class="session-matrix-card" onclick="AuthorMatrixEngine.selectSession(4)">
+            <div class="session-badge">Session 4</div>
+            <div class="session-topic"><span class="en">Zano Drone</span><span class="zh">Zano 無人機</span></div>
+            <div class="session-confusion"><span class="en">Sounds right ≠ True</span><span class="zh">聽來對 ≠ 是真的</span></div>
+          </div>
+        </div>
+
+        <div id="sessionMatrixDetail" class="pitch-card" style="margin:2px 0 4px 0; padding:5px 8px;">
+          <span class="en"><b>S1 Looks like:</b> AI made the concept stronger ➔ <b>Actually:</b> I couldn't stand behind it ➔ <b>Confused:</b> Reading smoothly ≠ Standing up to scrutiny</span>
+          <span class="zh"><b>S1 看起來是：</b>AI 讓概念變強了 ➔ <b>其實是：</b>我反而不敢背書 ➔ <b>搞混了：</b>讀起來順 ≠ 站得住</span>
+        </div>
+
+        <button type="button" class="next-slide-prompt" onclick="AppNav.goToNext()" style="margin-top:4px;">
+          <span class="en">Next: 4-Stage Executive Framework & Action Rules</span>
+          <span class="zh">下一步：4 階段創新管理總結與實戰法則</span>
+          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 13: 07 4-STAGE FRAMEWORK & 5 MANAGERIAL ACTION RULES
+         ==================================================================== -->
+    <section class="slide-screen snap-section" id="slide-13">
+      <div class="slide-content">
+        <div class="chapter-badge">
+          <span class="en">07 · Executive Synthesis & Action Rules</span>
+          <span class="zh">07 · 4 階段管理總結與管理者實戰法則</span>
+        </div>
+        <div class="slide-title">
+          <span class="en">From Plausible Ideas to Accountable Commitments</span>
+          <span class="zh">從聽起來像樣的點子，到敢背書的策略承諾</span>
+        </div>
+
+        <!-- 4-Stage Synthesis Interactive Grid -->
+        <div class="framework-4stages-grid">
+          <div class="stage-card active" id="stageCard1" onclick="StagesEngine.selectStage(1)">
+            <div class="stage-num">Session 1</div>
+            <div class="stage-title"><span class="en">1 · Sequence</span><span class="zh">1 · 順序</span></div>
+            <div class="stage-desc"><span class="en">Human-first vs AI-first</span><span class="zh">選順序，不只選工具</span></div>
+          </div>
+          <div class="stage-card" id="stageCard2" onclick="StagesEngine.selectStage(2)">
+            <div class="stage-num">Session 2</div>
+            <div class="stage-title"><span class="en">2 · Diagnose</span><span class="zh">2 · 診斷</span></div>
+            <div class="stage-desc"><span class="en">Quality vs Diversity</span><span class="zh">個人品質 vs 集體塌陷</span></div>
+          </div>
+          <div class="stage-card" id="stageCard3" onclick="StagesEngine.selectStage(3)">
+            <div class="stage-num">Session 3</div>
+            <div class="stage-title"><span class="en">3 · Design</span><span class="zh">3 · 設計</span></div>
+            <div class="stage-desc"><span class="en">5 Search Interventions</span><span class="zh">5 個搜尋介入支點</span></div>
+          </div>
+          <div class="stage-card" id="stageCard4" onclick="StagesEngine.selectStage(4)">
+            <div class="stage-num">Session 4</div>
+            <div class="stage-title"><span class="en">4 · Commit</span><span class="zh">4 · 承諾</span></div>
+            <div class="stage-desc"><span class="en">Evidence & Judgment</span><span class="zh">依證據需求下賭注</span></div>
+          </div>
+        </div>
+
+        <!-- Dynamic Stage Detail Box -->
+        <div id="stageDetailBox" class="stage-detail-box">
+          <div style="font-weight:800; color:var(--ink);  margin-bottom:2px;" id="stageDetailTitle">
+            <span class="en">Session 1 · Sequence: Exploration is a one-shot budget, spend it first-hand</span>
+            <span class="zh">Session 1 · 順序：探索預算只有一次，花在第一手</span>
+          </div>
+          <div style="color:var(--ink-80);" id="stageDetailContent">
+            <span class="en"><b>The Core Trap:</b> An AI-first workflow locks teams into the model’s default high-probability basin from step zero.<br><b>Managerial Solution:</b> Adopt <b>Human-first</b>. Humans place the initial bet in unexplored outer space; AI is reserved for local polishing afterwards.</span>
+            <span class="zh"><b>核心陷阱：</b>AI-first 流程會將團隊死鎖在預設的高機率字詞收斂區。<br><b>管理解法：</b>採用 <b>Human-first</b>，先由人類依據直覺在無人探索的外圍落子，再交由 AI 修飾整理。</span>
+          </div>
+        </div>
+
+        <!-- 5 Managerial Action Rules Carousel/Chips (From User Assignment Section 06) -->
+        <div style=" font-weight:800; color:var(--ink); margin-top:4px;">
+          <span class="en">Five Action Rules for Leaders (Click to explore):</span>
+          <span class="zh">管理者 5 大實戰行動法則（點擊切換查看）：</span>
+        </div>
+
+        <div class="rules-chips-grid">
+          <button type="button" class="rule-chip-btn active" id="ruleBtn1" onclick="RulesEngine.selectRule(1)">
+            <span class="en">1 · Sequence</span><span class="zh">1 · 選順序</span>
+          </button>
+          <button type="button" class="rule-chip-btn" id="ruleBtn2" onclick="RulesEngine.selectRule(2)">
+            <span class="en">2 · Deconstruct</span><span class="zh">2 · 拆維度</span>
+          </button>
+          <button type="button" class="rule-chip-btn" id="ruleBtn3" onclick="RulesEngine.selectRule(3)">
+            <span class="en">3 · Ask Gaps</span><span class="zh">3 · 問缺口</span>
+          </button>
+          <button type="button" class="rule-chip-btn" id="ruleBtn4" onclick="RulesEngine.selectRule(4)">
+            <span class="en">4 · Anchor Stance</span><span class="zh">4 · 先立立場</span>
+          </button>
+          <button type="button" class="rule-chip-btn" id="ruleBtn5" onclick="RulesEngine.selectRule(5)">
+            <span class="en">5 · Sanctuary</span><span class="zh">5 · 接半成形</span>
+          </button>
+        </div>
+
+        <div id="ruleDetailCard" class="rule-detail-card">
+          <span class="en"><b>Rule 1 · Sequence over Tool:</b> True exploration is a one-shot budget. Spend it deliberately on the first step. Never let AI choose where your search begins.</span>
+          <span class="zh"><b>準則 1 · 選順序，不只選工具：</b>真正的探索只有第一次機會，刻意地用掉它。不要讓 AI 替你決定第一步探索落在何處。</span>
+        </div>
+
+        <div class="pull-quote" style="margin:4px 0; padding:4px 8px; border-left-color: var(--data-2);">
+          <span class="en">“If representation can distort judgment, it can also correct it. Deciding what your team is made to see is one of the few levers left.”</span>
+          <span class="zh">「如果呈現方式能夠誤導判斷，它也能夠矯正判斷。決定讓團隊看見什麼，是管理者剩下不多的槓桿之一。」</span>
+        </div>
+
+        <!-- FOOTER BLOCK -->
+        <footer class="site-footer">
+          <blockquote>
+            <span class="en">Written by Yu Chen Chang. Synthesizes the MBA elective <em>AI for Business Innovation and Venture Creation</em> taught by Prof. Naomi Haefner at IMD Business School.</span>
+            <span class="zh">本篇由 Yu Chen Chang 撰寫。架構全面融合 IMD 商學院 Naomi Haefner 教授主講之 MBA 選修課程《AI for Business Innovation and Venture Creation》。</span>
+          </blockquote>
+
+          <div style=" line-height: 1.4; color:var(--ink-72);">
+            <span class="en"><strong>Key References:</strong> Haefner et al. (2021); Doshi & Hauser (2024); Meincke et al. (2025); Boussioux et al. (2024); Csaszar et al.; Vaccaro et al.; Dell'Acqua et al. / BCG.</span>
+            <span class="zh"><strong>重要文獻：</strong>Haefner et al. (2021)；Doshi & Hauser (2024)；Meincke et al. (2025)；Boussioux et al. (2024)；Csaszar et al.；Vaccaro et al.；Dell'Acqua et al. / BCG。</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/ScrollToPlugin.min.js"></script>
+  <script src="js/similarity.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/fallback-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
