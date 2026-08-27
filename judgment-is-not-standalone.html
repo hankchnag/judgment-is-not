@@ -1385,6 +1385,54 @@ html[lang="zh-Hant"] .card-desc {
   font-weight: 500;
 }
 
+/* ==========================================================================
+   7. Mobile (≤640px) — the display type and multi-column grids below are
+   sized for desktop; without this they read oversized and cramped on a
+   360–390px phone screen, which is the primary case for this page.
+   ========================================================================== */
+@media (max-width: 640px) {
+  .slide-screen {
+    padding: 64px 20px 40px 20px;
+  }
+
+  h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  h1 .hl {
+    padding: 1px 8px;
+  }
+
+  .slide-title {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .lead-text {
+    font-size: 14.5px;
+  }
+
+  .big-stat-num {
+    font-size: 21px;
+  }
+
+  .sessions-matrix-grid,
+  .role-tabs-grid,
+  .framework-4stages-grid,
+  .cards-grid,
+  .big-stat-grid,
+  .c3-stats-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rules-chips-grid,
+  .lenses-5-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 </style>
 </head>
 <body>
