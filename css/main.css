@@ -1333,4 +1333,16 @@ html[lang="zh-Hant"] .card-desc {
   .lenses-5-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+
+  /* The industry text-input + "Generate 3 Concepts" button used to sit
+     side by side. At phone widths the button's label wrapped onto 3 lines
+     and grew tall while the input text got clipped. Stack them instead. */
+  .input-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-row .btn-primary {
+    width: 100%;
+  }
 }
